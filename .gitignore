@@ -1,0 +1,15 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.env
+.env.*
+.streamlit/secrets.toml
+*.pkl
+*.joblib
+data/*
+!data/README.md
+models/*
+!models/README.md
